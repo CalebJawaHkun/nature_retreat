@@ -8,6 +8,8 @@ import { useEffect } from 'react';
 import { useSound } from 'components/utils/SoundProvider';
 import PopupFeedback from 'components/utils/PopupFeedback';
 import BreathingExercise from 'components/TheBreathingExercise';
+import BubblePopGame from 'components/BubblePop';
+
 
 function MetaData(cssClass, songIndex) {
   this.cssClass = cssClass;
@@ -28,7 +30,8 @@ function App() {
   '/act_diary': new MetaData('act_diary', 2),
   '/act_garden': new MetaData('act_garden', 3),
   '/main': new MetaData('main', 3),
-  '/act_breath': new MetaData('act_breath')
+  '/act_breath': new MetaData('act_breath'),
+  '/mini_bubble': new MetaData('mini_bubble', 4)
  }[currentPath] || new MetaData(undefined, 0);
 
  let isExclussive = [

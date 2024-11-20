@@ -6,7 +6,7 @@ import { useSound } from "./utils/SoundProvider";
 import Storage from "model/Storage";
 import Setting from "./utils/Settings";
 
-import { useLocation, useNavigate } from "react-router-dom";
+import { replace, useLocation, useNavigate } from "react-router-dom";
 
 
 function Cell(position) {
@@ -18,6 +18,77 @@ function Activity(name, position, url) {
     this.position = position;
     this.url = url;
     this.isClickable = false;
+}
+
+function MiniGame(name, url) {
+    this.name = name;
+    this.url = url;
+}
+
+function MiniGameActivities({activities, pos}) {
+
+    let [isVisible, reverseVisibility] = useReducer(pre => !pre, false);
+    console.log('present');
+
+    let nav = useNavigate();
+
+    const minigamediv = {
+        position: 'fixed',
+        top: `${pos.y}px`,
+        left: `${pos.x}px`,
+        width: '50px',
+        height: '50px',
+        borderRadius: '5em',
+        backgroundColor: 'white',
+        border: '3px solid black',
+        zIndex: '5',
+        cursor: 'pointer'
+    };
+
+    const miniWrapperStyle = {
+        width: '250px',
+        height: '120px',
+        padding: '0 1em 1em',
+        backgroundColor: '#dbae58',
+        borderRadius: '.3em',
+        position: 'absolute',
+        bottom: '50px',
+        left: '-100px',
+        overflow: 'auto',
+        display: `${isVisible ? 'block' : 'none'}`,
+        padding: '.5em'
+    };
+
+    const minigame_style = {
+        
+        textAlign: 'center',
+        backgroundColor: 'white',
+        padding: '.5em',
+        borderRadius: '.3em'
+        
+    }
+
+
+    return (
+        <div 
+        onClick={() => reverseVisibility()}
+        className={`minigame_circle `}
+        style={minigamediv}>
+            <div className='minigames'
+            style={miniWrapperStyle}>
+                {activities.map(
+                    ({name, url}) => 
+                        <div 
+                        className="minigame"
+                        style={minigame_style}
+                        onClick={() => {nav(url, { replace: true})}}>
+                            <p style={{margin: 0}}> {name} </p>
+                        </div>
+                )}
+            </div>
+
+        </div>
+    )
 }
 
 function ActivityWindow({activityObj}) {
@@ -145,6 +216,10 @@ export default function Main_Hub({showBoundary=false}) {
         new Activity('Breathing Exercise', new XY(1200, 800), '/act_breath')
     ]);
 
+    let [minigames, updateMinigames] = useState([
+        new MiniGame('Bubblepop', '/mini_bubble')
+    ]);
+
     // a function that check where the current chracter is at compared to the board.
     const nearWhere = (posToCheck) => {
         let nears = [
@@ -231,6 +306,13 @@ export default function Main_Hub({showBoundary=false}) {
                 activities.map(
                     (act) => <ActivityWindow activityObj={act}/>
                 )
+
+            }
+
+            {
+                <MiniGameActivities 
+                activities={minigames}
+                pos={new XY(1600, 400)}/>
             }
 
             <Setting/>

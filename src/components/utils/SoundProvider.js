@@ -1,4 +1,4 @@
-import { BGS1, BGS2, BGS3, BGS4 } from "assets/SfxSongs/BGSongs/BGSongsBarrel";
+import { BGS1, BGS2, BGS3, BGS4, BGS5 } from "assets/SfxSongs/BGSongs/BGSongsBarrel";
 import { 
     CancelSFX, 
     SelectSFX, 
@@ -8,9 +8,11 @@ import {
     PageflipSFX,
     MenuSFX,
     PopSFX,
-    ObjPlacedSFX
+    ObjPlacedSFX,
+    BubblePopSFX
 } 
 from "assets/SfxSongs/SFX/SfxBarrel";
+import BubblePop from "components/BubblePop";
 
 import React, { createContext, useContext, useState } from "react";
 import ReactHowler from "react-howler";
@@ -56,7 +58,8 @@ export default function SoundProvider({ children }) {
         new BGSong(0, BGS1, false),
         new BGSong(1, BGS2, false),
         new BGSong(2, BGS3, false),
-        new BGSong(3, BGS4, false)
+        new BGSong(3, BGS4, false),
+        new BGSong(4, BGS5, false)
     ]);
 
     const selectBgSong = (songIndex) => {
@@ -81,6 +84,7 @@ export default function SoundProvider({ children }) {
         playMenu: () => playSoundEffect(MenuSFX),
         playPop: () => playSoundEffect(PopSFX), 
         playObjPlaced: () => playSoundEffect(ObjPlacedSFX),
+        playBubblePop:() => playSoundEffect(BubblePopSFX),
         selectBgSong,
         modifyMusicVolume, musicVolume,
         modifySFXVolume, sfxVolume,

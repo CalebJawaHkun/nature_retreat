@@ -7,6 +7,7 @@ import PageflipSFX from './Pageflip.mp3';
 import MenuSFX from './Menu.mp3';
 import PopSFX from './Pop.mp3';
 import ObjPlacedSFX from './ObjPlaced.mp3';
+import BubblePopSFX from './PopSFX.mp3';
 
 export {
     CancelSFX, 
@@ -17,5 +18,6 @@ export {
     PageflipSFX,
     MenuSFX,
     PopSFX,
-    ObjPlacedSFX
+    ObjPlacedSFX,
+    BubblePopSFX
 };

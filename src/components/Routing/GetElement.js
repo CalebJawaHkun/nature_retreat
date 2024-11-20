@@ -7,6 +7,8 @@ import DiaryV2 from "components/TheDiary";
 import Gardening from "components/TheLandPlot";
 import Meditation from "components/TheMeditation";
 import BreathingExercise from "components/TheBreathingExercise";
+import BubblePop from "components/BubblePop";
+import Puzzle from "components/Puzzle";
 
 
 export default function GetElement() {
@@ -15,8 +17,8 @@ export default function GetElement() {
     let selectedchar = localStorage.getItem('selectedchar'); 
     let currentloc = useLocation().pathname;
 
-    console.log('Char is Selected: ', charIsSelected);
-    console.log('Selected Character: ', JSON.parse(selectedchar));
+    //console.log('Char is Selected: ', charIsSelected);
+   // console.log('Selected Character: ', JSON.parse(selectedchar));
 
 
     let isBeforeMainHub = [
@@ -27,8 +29,8 @@ export default function GetElement() {
         '/act_diary', '/act_garden', '/act_med', '/act_breath'
     ].includes(currentloc);
     
-    console.log('Is Before Main Hub: ', isBeforeMainHub);
-    console.log('Is At Act: ', isAtAct);
+    //console.log('Is Before Main Hub: ', isBeforeMainHub);
+   // console.log('Is At Act: ', isAtAct);
 
     return(
         <Routes>
@@ -74,6 +76,10 @@ export default function GetElement() {
             <Route element={
                 <BreathingExercise/>
             } path={"/act_breath"}/>
+            <Route element={
+                <BubblePop/>
+            } path={"/mini_bubble"}/>
+
         </Routes>
     )
 }
