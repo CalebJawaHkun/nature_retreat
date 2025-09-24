@@ -1,0 +1,15 @@
+.stepper-box {
+    position: absolute;
+    z-index: 4; 
+    background-color: greenyellow;
+    padding: 1em;
+    border-radius: .5em;
+    top: 40%; 
+    left: 10%;
+    transform: translate(-40%, -10%);
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+}
+.stepper-box * {
+    margin: 0;
+}
+.stepper-box h2 { color: green; }

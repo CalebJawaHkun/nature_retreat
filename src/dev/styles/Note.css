@@ -1,0 +1,102 @@
+.note-container {
+    text-align: center;
+    width: 500px;
+    background-color: beige;
+    display: block;
+    padding: 1em;
+    border-radius: 10px;;
+}
+.notebook {
+    height: 600px;
+    background-repeat: no-repeat;
+    background-origin: border-box;
+    background-position: 55% 50%;
+    background-size: 150%;
+    position: relative;
+}
+.notecontrol {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.1rem;
+    margin: .5em 0;
+}
+.bookCtrlBtn {
+    flex-basis: 130px;
+}
+.invisbut {
+    display: none;
+}
+
+.note-return, .pageNum {
+    position: absolute;
+}
+.note-return {
+    top: 5px;
+    right: -5pc;
+}
+.pageNum {
+    bottom: 5px;
+    left: 5pc;
+}
+
+.input {
+    font: inherit;
+    font-weight: bold;
+    position: absolute;
+    width: 72%;
+    resize: none;
+    background: none;
+    left: 21%;
+    border: none;
+}
+.input:focus {
+    outline: none;
+}
+.header {
+    top: 0;
+    height: 10%;
+    padding: .5em .2em;
+    overflow: hidden;
+    font-size: 1.3rem;
+}
+.body {
+    top: 9%;
+    height: 80%; 
+    padding-left: .2em;
+}
+
+.note-toleft {
+    position: absolute;
+    top: 0;
+    z-index: 5;
+}
+.contents-con {
+    border: 2px solid black;
+    background: white;
+    text-align: left;
+    padding: .5em;
+    left: -80%;
+}
+.contents-con > h3 { margin: 0 0 .5em; }
+.content {
+    cursor: pointer;
+    border-radius: 1em;
+    font-size: .8em;
+    text-align: left;
+    width: 350px;
+    background-color: grey;
+    padding: 0 1em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background-color .1s ease-in;
+}
+.content.selected { background-color: darkslategray; color: white; }
+.content:hover {
+    background-color: darkslategray;
+}
+.content + .content { margin-top: .4em; }
+
+.content-but {
+    left: -20%;
+}

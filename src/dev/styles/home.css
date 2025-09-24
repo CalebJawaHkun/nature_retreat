@@ -1,0 +1,43 @@
+        @keyframes bliping {
+            0% {
+                opacity: 1;
+            }
+
+            30% {
+                opacity: .5;
+            }
+
+            50% {
+                opacity: .0;
+            }
+
+            75% {
+                opacity: .5;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+.home {
+    font-size: 1.3rem;
+    width: 900px;
+    padding: 1em;
+    text-align: center;
+}
+
+.title {
+    background-color: black;
+    display: inline-block;
+    border-radius: .3em;
+    padding: .1em;
+}
+
+.start {
+    animation: bliping 1.5s .2s infinite linear;
+    
+}
+span {
+    color: white;
+}

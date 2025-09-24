@@ -1,0 +1,43 @@
+
+.canvas, .carouselcon {
+    display: flex;
+}
+
+.carouselcon h2, .carouselcon h3 { margin: 0 }
+.carouselcon {
+    padding: 1em 2em;
+    flex-direction: column;
+    align-items: center;
+    gap: 2em;
+}
+.canvas {
+    position: relative;
+    justify-content: space-around;
+    text-align: center;
+    width: 90%;
+}
+.char {
+    border: 2px solid black;
+    border-radius: .5em;
+    padding: 0 .5em;
+    flex-shrink: 1;
+    color: white;
+}
+
+.chardes {
+    width: 700px;
+    border: 2px solid black;
+    padding: 0 .5em;
+    border-radius: .5em;
+}
+
+.nextchar {
+    --x: -60px;
+    bottom: 5px;
+}
+.nextchar.next {
+    right: var(--x);
+}
+.nextchar.prev {
+    left: var(--x);
+}

@@ -1,0 +1,46 @@
+@font-face {
+    font-family: 'pacifico';
+    src: url('../../assets/Fonts/Pacifico-Regular.ttf') format('truetype');
+}
+
+:root {
+    box-sizing: border-box;
+    font-family: 'pacifico';
+}
+
+:root * {
+    box-sizing: inherit;
+}
+
+.root {
+  overflow: hidden;
+  position: relative;
+}
+button {
+    font: inherit;
+    cursor: pointer;
+    font-size: .8em;
+    font-weight: bold;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 8px; /* slim */
+  height: 8px; /* slim for horizontal scroll */
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888; 
+  border-radius: 9999px; /* pill-shaped */
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}

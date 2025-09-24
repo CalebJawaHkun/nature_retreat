@@ -1,0 +1,32 @@
+.breath-con, .circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.breath-con {
+    padding: 1em;
+    border-radius: 1em;
+    background-color: aqua;
+    transition: height .5s ease-out;
+}
+.breath-con > * {
+    margin: 0;
+}
+.circle {
+    width: 140px;
+    height: 140px;
+    border-radius: 10em;
+    color: black;
+    background-color: gold;
+    border: 3px solid white;
+    margin: .4in 0;
+}
+
+.breath-return {
+    position: absolute;
+    top: -25%;
+    left: 40%;
+}

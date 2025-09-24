@@ -1,0 +1,32 @@
+[
+  {
+    "key": "capy",
+    "name": "Capy",
+    "description": "Meet Capy, the chillest of them all. Known for his laid-back attitude, Capy loves to float on calm rivers and can nap just about anywhere. He believes every problem can be solved with a little relaxation and a lot of snacks. If you're looking for a wise, soothing guide, Capy’s got you covered.",
+    "color": "#FF6B6B"
+  },
+  {
+    "key": "dog",
+    "name": "Daisy",
+    "description": "Bubbly and full of energy, Daisy the Dog is always up for a new adventure. With her playful spirit and loyal heart, she's the best friend you could ask for. Daisy can’t wait to join you, wagging her tail at every exciting discovery along the way.",
+    "color": "#FFD93D"
+  },
+  {
+    "key": "frog",
+    "name": "Hopper",
+    "description": "This little frog, named Hopper, is a curious explorer with a knack for finding hidden spots and secret paths. Hopper loves the rain, hopping through puddles, and croaking soft songs under the moonlight. If you're up for a gentle journey of discovery, Hopper’s ready to leap in!",
+    "color": "#6BCB77"
+  },
+  {
+    "key": "shroom",
+    "name": "Mush",
+    "description": "Mellow and mysterious, Mush is a quiet friend with a warm heart. Mush spends its days soaking up the morning dew and sharing little secrets about nature. If you’re looking for a companion who brings peace and serenity, Mush is happy to be by your side.",
+    "color": "#4D96FF"
+  },
+  {
+    "key": "cat",
+    "name": "Luna",
+    "description": "Quiet and graceful, Luna the Cat moves with curiosity and elegance. She loves exploring cozy corners, basking in the sunlight, and curling up for peaceful naps. If you seek a clever and comforting companion, Luna is ready to share quiet moments with you.",
+    "color": "#9D4EDD"
+  }
+]

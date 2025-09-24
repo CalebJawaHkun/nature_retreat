@@ -1,0 +1,25 @@
+.gameplay-box {
+    width: 99vw;
+    height: 98vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #171628;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.gameplay-char { 
+    position: absolute;
+    bottom: 20%;
+}
+.ReturnBtn {
+    position: fixed;
+    top: 1.5in;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+    z-index: 5;
+}
